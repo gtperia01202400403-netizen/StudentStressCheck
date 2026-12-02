@@ -4,7 +4,7 @@ import streamlit as st
 from src.scoring import load_reference
 from ui import esc, icon
 
-GROUP_NAME = "Ground Truth Projections"
+GROUP_NAME = "Group 12"
 REPO_URL = "https://github.com/gtpgame37/SSC-ADS"
 
 try:
