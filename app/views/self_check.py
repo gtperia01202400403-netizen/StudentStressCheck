@@ -108,7 +108,7 @@ if not st.session_state.stress_check_started:
             )
         st.markdown(
             '<h1 class="ssc-hero-title">Ever feel overwhelmed without knowing why?</h1>'
-            '<p class="ssc-hero-lead">Check in across 15 everyday university moments to uncover your stress level and see what is weighing on you. Nothing is stored.</p>'
+            '<p class="ssc-hero-lead">Take a 3-minute check-in across 15 everyday university moments to uncover your stress level and see what is weighing on you. Nothing is stored.</p>'
             '<div class="ssc-chips">'
             '<span class="ssc-chip-soft">' + icon("lock", 15) + "100% private in your browser</span>"
             '<span class="ssc-chip-soft">' + icon("schedule", 15) + "15 quick statements</span>"
