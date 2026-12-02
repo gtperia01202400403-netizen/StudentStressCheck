@@ -66,6 +66,13 @@ cards = [
         f"<p><strong>Team:</strong> {esc(GROUP_NAME)} · "
         f'<a href="{esc(REPO_URL)}" target="_blank">GitHub Repository</a></p>',
     ),
+    (
+        "code",
+        "About the project",
+        "<p>Built as an applied data science group project using Python and Streamlit.</p>"
+        f"<p><strong>Group:</strong> {esc(GROUP_NAME)}</p>"
+        f'<p><strong>Source code:</strong> <a href="{esc(REPO_URL)}" target="_blank">{esc(REPO_URL)}</a></p>',
+    ),
 ]
 
 for icon_name, title_txt, body_html in cards:
