@@ -52,7 +52,7 @@ cards = [
     ),
     (
         "info",
-        "What it cannot do",
+        "Limitation",
         "<ul><li>Not a medical, clinical, or psychological diagnosis.</li>"
         "<li>Does not predict future mental health or academic outcomes.</li>"
         "<li>Reflects one university sample and should not label or judge any student.</li></ul>",
