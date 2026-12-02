@@ -59,7 +59,7 @@ cards = [
     ),
     (
         "verified_user",
-        "Your privacy &amp; support",
+        "Your privacy",
         "<p>Your check-in answers stay in your active session and are not stored or logged. "
         "If campus pressure feels heavy, reach out to your campus guidance office, a trusted "
         "mentor, or a local support helpline.</p>"
