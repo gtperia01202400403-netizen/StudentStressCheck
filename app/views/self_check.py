@@ -136,8 +136,7 @@ with st.container(key="ssc_test"):
     st.markdown(
         '<h1 class="ssc-h1">Student Stress Check</h1>'
         '<p class="ssc-lead">How is student life affecting you? Tell us how often each statement '
-        f"applies to you, and see how you compare with {ref['n_respondents']} university students "
-        "who took part in a survey.</p>"
+        f"applies to you.</p>"
         '<div class="ssc-notice">' + icon("verified_user") + "<p>Not a medical or psychological "
         "diagnosis. Your answers are used only while you are on this page and are not stored by "
         "this app.</p></div>",
