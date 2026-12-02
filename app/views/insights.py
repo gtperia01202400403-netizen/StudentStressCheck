@@ -131,8 +131,8 @@ with st.container(key="card_compare"):
     cats = vinfo["categories"]
 
     col_a, col_b = st.columns(2)
-    a = col_a.selectbox("Group A (green bars)", cats, index=0, key=f"a_{var}")
-    b = col_b.selectbox("Group B (terracotta bars)", cats, index=1, key=f"b_{var}")
+    a = col_a.selectbox("Group A", cats, index=0, key=f"a_{var}")
+    b = col_b.selectbox("Group B", cats, index=1, key=f"b_{var}")
 
     if a == b:
         st.info("Choose two different groups to compare.")
