@@ -62,9 +62,7 @@ cards = [
         "Your privacy",
         "<p>Your check-in answers stay in your active session and are not stored or logged. "
         "If campus pressure feels heavy, reach out to your campus guidance office, a trusted "
-        "mentor, or a local support helpline.</p>"
-        f"<p><strong>Team:</strong> {esc(GROUP_NAME)} · "
-        f'<a href="{esc(REPO_URL)}" target="_blank">GitHub Repository</a></p>',
+        "mentor, or a local support helpline.</p>",
     ),
     (
         "code",
