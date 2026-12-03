@@ -197,12 +197,30 @@ body.ssc-js-particles .ssc-spore { display: none; }
 .st-key-tree_hero:has(button:focus-visible) { outline: 3px solid var(--primary); outline-offset: 6px; }
 
 .ssc-tree-aura {
-  width: 208px; height: 208px; border-radius: 9999px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px auto;
+  width: 208px;
+  height: 208px;
+  min-width: 208px;
+  max-width: 208px;
+  min-height: 208px;
+  max-height: 208px;
+  aspect-ratio: 1 / 1;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px auto;
   background: radial-gradient(circle, rgba(181, 226, 201, 0.65) 0%, rgba(233, 240, 234, 0.3) 65%, transparent 100%);
   animation: sscPulseAura 3.4s ease-in-out infinite;
   transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.28s ease;
 }
-.ssc-tree-aura img { width: 144px; height: 144px; transform-origin: 70px 122px; animation: sscSway 4.8s ease-in-out infinite; }
+.ssc-tree-aura img {
+  width: 144px;
+  height: 144px;
+  object-fit: contain;
+  transform-origin: 70px 122px;
+  animation: sscSway 4.8s ease-in-out infinite;
+}
 .st-key-tree_hero:hover .ssc-tree-aura { transform: scale(1.07); box-shadow: 0 20px 48px rgba(37, 78, 59, 0.24), 0 0 0 12px rgba(181, 226, 201, 0.45); animation-play-state: paused; }
 .st-key-tree_hero:active .ssc-tree-aura { transform: scale(0.98); }
 @keyframes sscPulseAura {
